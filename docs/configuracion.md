@@ -4,6 +4,49 @@ Lo más fácil es usar la pantalla de ajustes: `http://localhost:8780/ajustes` e
 
 Si el archivo tiene un error, el panel sigue con la última versión buena y los ajustes te dicen qué corregir. Cada vez que guardas desde los ajustes, la versión anterior queda en `config.anterior.json`.
 
+## Ejemplo completo
+
+```json
+{
+  "tema": { "base": "retro", "fondo": "#2b1a4a", "pantalla": "#b9ea68" },
+  "cabecera": "cancion",
+  "filas": [
+    {
+      "alto": "grande",
+      "botones": [
+        {
+          "tipo": "grupo",
+          "nombre": "Estudio",
+          "icono": "libro",
+          "abre": [
+            { "web": "https://es.wikipedia.org" },
+            { "app": "Spotify" }
+          ]
+        }
+      ]
+    },
+    {
+      "alto": "normal",
+      "botones": [
+        { "tipo": "anterior" },
+        { "tipo": "pausa" },
+        { "tipo": "siguiente" },
+        { "tipo": "volumen" }
+      ]
+    },
+    {
+      "alto": "normal",
+      "botones": [
+        { "tipo": "pomodoro", "minutos": 25 },
+        { "tipo": "microfono" },
+        { "tipo": "atajo", "nombre": "Silenciar", "icono": "campana", "teclas": "Ctrl+Shift+M" },
+        { "tipo": "bloquear" }
+      ]
+    }
+  ]
+}
+```
+
 ## Aspecto
 
 | Campo | Valores |
@@ -53,3 +96,7 @@ Windows no deja que un programa envíe `Ctrl+Alt+Supr` ni `Win+L`. Para bloquear
 `app`, `web`, `libro`, `ia`, `codigo`, `chat`, `correo`, `musica`, `video`, `juego`, `carpeta`, `nota`, `calendario`, `campana`, `estrella`, `corazon`, `casa`, `rayo`, `teclado`, `globo`, `reloj`, `microfono`, `grabar`, `camara`, `candado`, `luna`, `anterior`, `pausa`, `siguiente`.
 
 Son dibujos propios del proyecto. No se incluyen logos de otras marcas.
+
+## OBS
+
+Necesitas OBS Studio 28 o posterior. En OBS, abre **Herramientas → Ajustes del servidor WebSocket** y activa el servidor. Después abre **`Configurar OBS.cmd`** en el PC y escribe la contraseña que muestra OBS. Se guarda cifrada para tu usuario de Windows.

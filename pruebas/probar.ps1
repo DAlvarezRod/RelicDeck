@@ -18,8 +18,8 @@ function Get-Fallo([string]$Json) { try { $null = ConvertTo-Panel $Json; '' } ca
 function Get-Uno([string]$Boton) { "{`"filas`":[{`"botones`":[$Boton]}]}" }
 $ejemplo = [IO.File]::ReadAllText((Join-Path $Raiz 'config.ejemplo.json'))
 Test-Que 'el ejemplo es válido' ((Get-Fallo $ejemplo) -eq '')
-$readme = [IO.File]::ReadAllText((Join-Path $Raiz 'README.md'))
-Test-Que 'el ejemplo del README es válido' ((Get-Fallo ([regex]::Match($readme, '(?s)```json\r?\n(.*?)```').Groups[1].Value)) -eq '')
+$readme = [IO.File]::ReadAllText((Join-Path $Raiz 'docs/configuracion.md'))
+Test-Que 'el ejemplo de la guía es válido' ((Get-Fallo ([regex]::Match($readme, '(?s)```json\r?\n(.*?)```').Groups[1].Value)) -eq '')
 Test-Que 'una fila con un solo botón' ((ConvertTo-Panel (Get-Uno '{"tipo":"pausa"}')).publico.filas[0].botones.Count -eq 1)
 Test-Que 'un grupo con una sola cosa' (@((ConvertTo-Panel (Get-Uno '{"tipo":"grupo","nombre":"A","abre":[{"app":"X"}]}')).acciones['0-0'].abre).Count -eq 1)
 Test-Que 'acentos y símbolos en nombres' ((ConvertTo-Panel (Get-Uno '{"tipo":"app","app":"Ñandú & <b>\"1\"</b>"}')).acciones['0-0'].abre[0].valor -eq 'Ñandú & <b>"1"</b>')
