@@ -26,6 +26,19 @@ Tú decides los colores, los botones, su orden, sus íconos y lo que hace cada u
 
 Mac y Linux no están soportados como PC controlado.
 
+### ¿Sirve con la pantalla rota?
+
+El dispositivo necesita que **la imagen se vea** y que **el táctil responda**.
+
+| Estado | ¿Sirve? |
+|---|---|
+| Vidrio agrietado, pero con imagen y táctil | Sí. Cúbrelo con un protector o cinta transparente para no cortarte |
+| Se ve, pero el táctil falla | Solo si acepta un ratón USB, casi siempre con un adaptador OTG |
+| El táctil responde, pero no se ve | Poco confiable: pulsarías a ciegas. Puede servir si duplicas la pantalla en un televisor |
+| Sin imagen ni táctil | No, hasta repararlo |
+
+Más detalles en [docs/dispositivos.md](docs/dispositivos.md#pantallas-rotas).
+
 ## Instalación
 
 ### 1. En el PC

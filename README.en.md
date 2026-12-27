@@ -28,6 +28,19 @@ You choose the colors, the buttons, their order, their icons and what each one d
 
 Mac and Linux are not supported as the controlled PC.
 
+### Does it work with a broken screen?
+
+The device needs a **visible picture** and a **working touchscreen**.
+
+| Condition | Does it work? |
+|---|---|
+| Cracked glass, but picture and touch work | Yes. Cover it with a screen protector or clear tape so you don't cut yourself |
+| Picture works, but touch fails | Only if it accepts a USB mouse, usually through an OTG adapter |
+| Touch works, but there is no picture | Unreliable: you would be tapping blind. It may work if you mirror the screen to a TV |
+| No picture and no touch | No, not until it is repaired |
+
+More details in [docs/dispositivos.md](docs/dispositivos.md#pantallas-rotas) (Spanish).
+
 ## Installation
 
 ### 1. On the PC

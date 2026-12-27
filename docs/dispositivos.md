@@ -32,6 +32,16 @@ El sonido del Pomodoro solo funciona si lo iniciaste con un toque y el dispositi
 
 Cualquier dispositivo con un navegador que entienda HTML5 debería servir. Si lo pruebas, cuéntalo en un *issue*: así crece la tabla de dispositivos probados.
 
+## Pantallas rotas
+
+El panel necesita que la imagen se vea y que el táctil responda. Un vidrio agrietado que cumple las dos cosas sirve: cúbrelo con un protector o cinta transparente para no cortarte.
+
+- **Se ve, pero el táctil falla:** prueba con un ratón USB. Casi siempre hace falta un adaptador **OTG**, y no todos los dispositivos lo admiten. Algunos no pueden cargar mientras usan el adaptador.
+- **El táctil responde, pero no se ve:** es poco confiable, porque pulsarías a ciegas. Puedes duplicar la pantalla en un televisor, por cable o de forma inalámbrica, si el modelo lo permite. Activarlo sin ver la pantalla puede ser difícil.
+- **Sin imagen ni táctil:** no sirve hasta repararlo.
+
+Antes de pagar una reparación, compara el precio con el de otro dispositivo usado. Si la pantalla está rota **y además levantada**, puede ser la batería hinchada: desconéctalo y no lo uses.
+
 ## Si lo dejas conectado todo el día
 
 - Baja el brillo. En pantallas OLED, una imagen fija durante meses puede dejar marca.
