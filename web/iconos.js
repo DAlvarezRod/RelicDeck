@@ -1,0 +1,36 @@
+/* RelicDeck - Copyright 2026 David Esteban Álvarez Rodríguez - Apache 2.0 */
+/* Íconos dibujados en una cuadrícula de 16 x 16. */
+var ICONOS = {
+  app: 'M2 2h5v5H2zM9 2h5v5H9zM2 9h5v5H2zM9 9h5v5H9z',
+  web: 'M1 2h14v12H1zM3 6v6h10V6zM3 4v1h1V4zM5 4v1h1V4z',
+  libro: 'M1 3h6v1h2V3h6v10H9v1H7v-1H1zM3 5v1h3V5zM3 7v1h3V7zM3 9v1h3V9zM10 5v1h3V5zM10 7v1h3V7zM10 9v1h3V9z',
+  ia: 'M7 1h2v2h5v10H2V3h5zM4 6v3h2V6zM10 6v3h2V6zM5 10v1h6v-1zM0 6h1v4H0zM15 6h1v4h-1zM4 14h3v1H4zM9 14h3v1H9z',
+  codigo: 'M4 4h2v2H4v1H3v2h1v1h2v2H4v-1H3v-1H2V9H1V7h1V6h1V5h1zM10 4h2v1h1v1h1v1h1v2h-1v1h-1v1h-1v1h-2v-2h2V9h1V7h-1V6h-2zM8 3h1v3H8v4H7v3H6V10h1V6h1z',
+  chat: 'M1 2h14v10H8v1H7v1H6v1H4v-3H1zM4 6v2h2V6zM7 6v2h2V6zM10 6v2h2V6z',
+  correo: 'M1 3h14v10H1zM3 5v1h1v1h1v1h2v1h2V8h2V7h1V6h1V5z',
+  musica: 'M5 2h9v10h-1v1h-3v-1H9v-2h1V9h2V5H7v8H6v1H3v-1H2v-2h1v-1h2z',
+  video: 'M1 3h14v10H1zM6 5v6h2v-1h1V9h1V7H9V6H8V5z',
+  juego: 'M3 4h10v1h1v2h1v5h-1v1h-2v-1h-1v-1H5v1H4v1H2v-1H1V7h1V5h1zM4 6v1H3v1h1v1h1V8h1V7H5V6zM10 6v1h1V6zM11 8v1h1V8z',
+  carpeta: 'M1 3h6v1h1v1h7v9H1zM3 7v1h10V7z',
+  nota: 'M3 1h8v1h1v1h1v12H3zM5 5v1h6V5zM5 8v1h6V8zM5 11v1h4v-1z',
+  calendario: 'M4 1h2v2h4V1h2v2h2v12H2V3h2zM4 7v2h2V7zM7 7v2h2V7zM10 7v2h2V7zM4 11v2h2v-2zM7 11v2h2v-2z',
+  campana: 'M7 1h2v1h2v1h1v2h1v5h1v2H2v-2h1V5h1V3h1V2h2zM6 13h4v1H9v1H7v-1H6z',
+  estrella: 'M7 1h2v3h1v2h5v2h-1v1h-1v1h-1v2h1v3h-2v-1H9v-1H7v1H5v1H3v-3h1v-2H3V9H2V8H1V6h5V4h1z',
+  corazon: 'M3 2h3v1h1v1h2V3h1V2h3v1h1v1h1v4h-1v1h-1v1h-1v1h-1v1h-1v1H9v1H7v-1H6v-1H5v-1H4v-1H3V9H2V8H1V4h1V3h1z',
+  casa: 'M7 1h2v1h1v1h1v1h1v1h1v1h1v1h1v2h-2v6H9v-4H7v4H3V9H1V7h1V6h1V5h1V4h1V3h1V2h1z',
+  rayo: 'M8 1h4v1h-1v2h-1v2h3v2h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v1H4v-1h1v-2h1v-2H3V8h1V6h1V4h1V3h1V2h1z',
+  teclado: 'M0 3h16v10H0zM2 5v2h2V5zM5 5v2h2V5zM8 5v2h2V5zM11 5v2h3V5zM2 9v2h2V9zM5 9v2h6V9zM12 9v2h2V9z',
+  globo: 'M5 1h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1H5v-1H3v-1H2v-2H1V5h1V3h1V2h2zM7 3H5v2H3v2h4zM9 3v4h4V5h-2V3zM3 9v2h2v2h2V9zM9 9v4h2v-2h2V9z',
+  reloj: 'M5 1h6v1H9v1h2v1h2v2h1v6h-1v2h-2v1H5v-1H3v-2H2V6h1V4h2V3h2V2H5zM7 6v4h4V9H9V6z',
+  microfono: 'M6 1h4v8H6zM3 7h1v3h1v1h6v-1h1V7h1v4h-1v1h-1v1H9v1h2v1H5v-1h2v-1H5v-1H4v-1H3z',
+  grabar: 'M5 2h6v1h2v2h1v6h-1v2h-2v1H5v-1H3v-2H2V5h1V3h2zM6 6v4h4V6z',
+  camara: 'M5 2h6v2h4v10H1V4h4zM6 6v1H5v4h1v1h4v-1h1V7h-1V6zM7 8h2v2H7z',
+  candado: 'M5 1h6v1h1v5h2v8H2V7h2V2h1zM6 3v4h4V3zM7 10v3h2v-3z',
+  luna: 'M6 1h3v1H8v1H7v5h1v1h1v1h4V9h2v2h-1v2h-2v1h-2v1H6v-1H4v-1H3v-1H2v-2H1V6h1V4h1V3h1V2h2z',
+  anterior: 'M2 3h2v10H2zM12 3h2v10h-2v-1h-2v-1H8v-1H6V9H5V7h1V6h2V5h2V4h2z',
+  pausa: 'M3 2h4v12H3zM9 2h4v12H9z',
+  sonar: 'M4 2h2v1h2v1h2v1h2v1h1v1h1v2h-1v1h-1v1h-2v1H8v1H6v1H4z',
+  siguiente: 'M12 3h2v10h-2zM2 3h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z',
+  completa: 'M1 1h5v2H3v3H1zM10 1h5v5h-2V3h-3zM1 10h2v3h3v2H1zM13 10h2v5h-5v-2h3z'
+};
+if (typeof module !== 'undefined' && module.exports) { module.exports = ICONOS; }

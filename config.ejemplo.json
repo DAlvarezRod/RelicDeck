@@ -1,0 +1,48 @@
+{
+  "tema": { "base": "retro" },
+  "cabecera": "cancion",
+  "filas": [
+    {
+      "alto": "grande",
+      "botones": [
+        {
+          "tipo": "grupo",
+          "nombre": "Estudio",
+          "icono": "libro",
+          "color": "#7a4bdc",
+          "abre": [
+            { "web": "https://es.wikipedia.org" },
+            { "app": "Calculadora" },
+            { "app": "Bloc de notas" }
+          ]
+        },
+        {
+          "tipo": "web",
+          "nombre": "Correo",
+          "icono": "correo",
+          "color": "#4fd482",
+          "web": "https://mail.google.com"
+        }
+      ]
+    },
+    {
+      "alto": "normal",
+      "botones": [
+        { "tipo": "anterior" },
+        { "tipo": "pausa" },
+        { "tipo": "siguiente" },
+        { "tipo": "volumen" }
+      ]
+    },
+    {
+      "alto": "normal",
+      "botones": [
+        { "tipo": "pomodoro", "minutos": 25 },
+        { "tipo": "microfono" },
+        { "tipo": "captura" },
+        { "tipo": "app", "nombre": "Archivos", "icono": "carpeta", "app": "Explorador de archivos" },
+        { "tipo": "bloquear" }
+      ]
+    }
+  ]
+}

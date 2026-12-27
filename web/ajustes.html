@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajustes de RelicDeck</title>
+<link rel="icon" href="/icono.png">
+<style>
+@font-face { font-family: Pixelify; font-weight: 700; src: url(/fuentes/pixelify-bold.woff2) format("woff2"); }
+@font-face { font-family: VT; src: url(/fuentes/vt323.woff2) format("woff2"); }
+:root { --fondo: #1e1433; --hoja: #2a1d46; --campo: #170e29; --linea: #4a3873; --texto: #f1eaff; --suave: #bfb0dd; --verde: #c9f27b; --violeta: #7a4bdc; --rojo: #ffb3a7; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+header { display: flex; align-items: center; gap: 16px; padding: 14px 28px; background: var(--campo); position: sticky; top: 0; z-index: 5; flex-wrap: wrap; }
+h1 { margin: 0; font: 700 28px/1.2 Pixelify, sans-serif; color: var(--verde); margin-right: auto; }
+h2 { margin: 0 0 14px; font-size: 21px; line-height: 1.2; }
+#estado { color: var(--suave); }
+#estado.mal { color: var(--rojo); } #estado.bien { color: var(--verde); }
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: 24px; padding: 24px 28px 60px; max-width: 1360px; margin: 0 auto; align-items: start; }
+aside { display: grid; gap: 24px; position: sticky; top: 84px; }
+#editor { display: grid; gap: 24px; }
+section { background: var(--hoja); border-radius: 12px; padding: 20px; min-width: 0; }
+button { font: inherit; color: var(--texto); background: #45326f; border: 0; border-radius: 8px; padding: 8px 14px; min-height: 40px; cursor: pointer; }
+button:hover { background: #563f8a; }
+button:disabled { opacity: .45; cursor: default; }
+button.fuerte { background: var(--verde); color: #1a2f0c; font-weight: 600; }
+button.fuerte:hover:enabled { background: #dcff9b; }
+button.chico { padding: 4px 10px; min-width: 40px; }
+input, select { font: inherit; color: var(--texto); background: var(--campo); border: 1px solid var(--linea); border-radius: 8px; padding: 8px 10px; min-height: 40px; width: 100%; min-width: 0; }
+input[type=color] { padding: 3px; width: 52px; cursor: pointer; }
+input[type=checkbox] { width: 20px; min-height: 20px; height: 20px; accent-color: var(--verde); }
+:focus-visible { outline: 3px solid var(--verde); outline-offset: 2px; }
+label { display: grid; gap: 4px; font-size: 14px; color: var(--suave); min-width: 0; }
+label.linea { display: flex; align-items: center; gap: 10px; font-size: 16px; color: var(--texto); }
+.colores { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 16px; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.fila { border-top: 1px solid var(--linea); padding-top: 16px; margin-top: 18px; }
+.barra { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.barra strong { margin-right: auto; }
+.barra select { width: auto; }
+details { background: #35265a; border-radius: 10px; margin-top: 8px; }
+summary { display: flex; align-items: center; gap: 12px; padding: 8px 12px; cursor: pointer; list-style: none; min-height: 48px; }
+summary::-webkit-details-marker { display: none; }
+summary svg { width: 24px; height: 24px; color: var(--verde); flex-shrink: 0; }
+summary .que { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+summary small { color: var(--suave); margin-left: auto; white-space: nowrap; }
+.cuerpo { padding: 6px 14px 16px; display: grid; gap: 14px; }
+.iconos { display: flex; flex-wrap: wrap; gap: 6px; }
+.iconos button { width: 42px; min-height: 42px; padding: 8px; }
+.iconos button[aria-pressed=true] { background: var(--verde); color: #1a2f0c; }
+.iconos svg { width: 26px; height: 26px; }
+svg { fill: currentColor; shape-rendering: crispEdges; display: block; }
+.abre { display: grid; grid-template-columns: 130px minmax(0, 1fr) auto; gap: 8px; }
+.pie { display: flex; gap: 8px; flex-wrap: wrap; }
+.dato { font: 30px/1.2 VT, monospace; color: var(--verde); overflow-wrap: anywhere; user-select: all; margin: 2px 0 12px; }
+.nota { color: var(--suave); font-size: 14px; margin: 6px 0 0; }
+.alerta { background: #5a2a2a; border-radius: 8px; padding: 10px 14px; margin: 0 0 14px; }
+#cuadro { position: relative; width: 100%; aspect-ratio: 1280 / 800; border-radius: 10px; overflow: hidden; background: #000; }
+#cuadro iframe { position: absolute; top: 0; left: 0; width: 1280px; height: 800px; border: 0; transform-origin: 0 0; }
+#cuadro.vertical { aspect-ratio: 400 / 720; width: 62%; margin: 0 auto; }
+#cuadro.vertical iframe { width: 400px; height: 720px; }
+ul { margin: 0; padding-left: 20px; }
+[hidden] { display: none !important; }
+@media (max-width: 1000px) { main { grid-template-columns: minmax(0, 1fr); padding: 16px; } aside { position: static; } }
+@media (max-width: 560px) { .dos, .abre { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ajustes de RelicDeck</h1>
+  <span id="estado" role="status"></span>
+  <button id="deshacer" disabled>Deshacer cambios</button>
+  <button id="guardar" class="fuerte" disabled>Guardar</button>
+</header>
+<main>
+  <div id="editor">
+    <section>
+      <h2>Aspecto</h2>
+      <div class="dos">
+        <label>Tema <select id="base"><option value="retro">Retro</option><option value="azul">Azul</option><option value="claro">Claro</option></select></label>
+        <label>Cabecera <select id="cabecera"><option value="cancion">Hora y canción</option><option value="texto">Hora y un texto tuyo</option><option value="hora">Solo la hora</option></select></label>
+      </div>
+      <label id="cajaTexto" style="margin-top:14px">Tu texto <input id="textoCabecera" maxlength="160"></label>
+      <div class="colores" id="colores"></div>
+      <p class="nota"><button id="originales" class="chico">Volver a los colores del tema</button></p>
+    </section>
+    <section>
+      <h2>Botones</h2>
+      <div id="filas"></div>
+      <p style="margin:18px 0 0"><button id="masFila">Agregar fila</button></p>
+    </section>
+  </div>
+  <aside>
+    <section>
+      <div class="barra"><h2 style="margin:0 auto 0 0">Vista previa</h2><button id="girar" class="chico">Ver en teléfono</button></div>
+      <div id="cuadro"><iframe id="vista" title="Vista previa del panel" src="/#vista" tabindex="-1"></iframe></div>
+    </section>
+    <section>
+      <h2>Conectar un dispositivo</h2>
+      <p class="alerta" id="sinRed" hidden>Tu red todavía no puede entrar. Cierra el panel, abre <b>Instalar.cmd</b> y vuelve a iniciarlo.</p>
+      <div id="conRed">
+        Abre esta dirección en su navegador
+        <div id="direcciones"></div>
+        y escribe este código
+        <div class="dato" id="codigo"></div>
+      </div>
+      <button id="nuevoCodigo">Cambiar el código</button>
+      <p class="nota">Al cambiarlo, todos los dispositivos tendrán que escribir el nuevo.</p>
+      <h3 style="margin:16px 0 4px;font-size:16px">Conectados</h3>
+      <ul id="dispositivos"></ul>
+      <label class="linea" style="margin-top:18px"><input type="checkbox" id="arranque"> Iniciar con Windows</label>
+    </section>
+  </aside>
+</main>
+<datalist id="apps"></datalist>
+<dialog id="confirma" style="background:var(--hoja);color:inherit;border:0;border-radius:12px;max-width:420px;padding:24px">
+  <p style="margin-top:0">¿Cambiar el código? Los dispositivos conectados dejarán de funcionar hasta que escribas el nuevo en cada uno.</p>
+  <form method="dialog" class="pie"><button value="si" class="fuerte">Cambiar</button><button value="no">Cancelar</button></form>
+</dialog>
+<script src="/iconos.js"></script>
+<script src="/ajustes.js"></script>
+</body>
+</html>

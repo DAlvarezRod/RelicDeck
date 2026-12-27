@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="RelicDeck">
+<meta name="format-detection" content="telephone=no">
+<title>RelicDeck</title>
+<link rel="icon" href="/icono.png">
+<link rel="apple-touch-icon" href="/icono.png">
+<link rel="stylesheet" href="/panel.css">
+<style id="tema"></style>
+</head>
+<body>
+<div id="panel" style="visibility:hidden">
+  <div id="marco"><div id="lcd">
+    <div id="reloj"><div id="hora">--:--</div><div id="fecha"></div></div>
+    <div id="raya"></div>
+    <div id="aviso" role="status"><div id="titulo"></div><div id="texto"></div></div>
+    <div id="barras" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <button id="completa" type="button" aria-label="Pantalla completa"></button>
+  </div></div>
+  <div id="filas"></div>
+</div>
+<div id="entrada" style="display:none">
+  <form id="forma" action="#">
+    <h1>RelicDeck</h1>
+    <label for="codigo">Escribe el código que aparece en los ajustes del PC</label>
+    <input id="codigo" type="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="XXXX-XXXX-XXXX-XXXX">
+    <button type="submit" id="conectar">Conectar</button>
+    <p id="fallo" role="alert"></p>
+  </form>
+</div>
+<noscript>Este panel necesita JavaScript. Actívalo en los ajustes del navegador.</noscript>
+<script src="/firma.js"></script>
+<script src="/iconos.js"></script>
+<script src="/panel.js"></script>
+</body>
+</html>

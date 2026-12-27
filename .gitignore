@@ -1,0 +1,11 @@
+# Datos de cada persona: nunca se publican
+config.json
+config.json.nuevo
+config.anterior.json
+*.clave
+*.log
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
