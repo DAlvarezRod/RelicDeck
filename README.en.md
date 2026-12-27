@@ -4,6 +4,10 @@
 
 Turn an old tablet or phone into a button panel for your Windows PC. Created by David Esteban Álvarez Rodríguez.
 
+![Two Samsung tablets showing RelicDeck in front of a laptop: a white Galaxy Tab 3 Lite and a Galaxy Tab A8](docs/relicdeck.jpg)
+
+*The same panel on a Galaxy Tab 3 Lite running Android 4.4.4 (left) and a Galaxy Tab A8 running Android 14 (right).*
+
 The device only needs a browser and the same Wi-Fi as the PC. Nothing gets installed on it, there are no accounts, and nothing goes through the internet.
 
 > The panel, the settings page and the guides in `docs/` are currently in Spanish only. This page translates the labels you will need.
